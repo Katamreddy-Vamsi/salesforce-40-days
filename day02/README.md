@@ -6,7 +6,7 @@
 - *Franchise* (Purse, City) and *Player* (Role, Base Price, Country)
 - *Auction Bid*: a junction object with two Master-Detail fields (many-to-many)
 
-![Schema](schema.png)
+![Schema](AuctionWarRoomSchema.png)
 
 ## Features
 - *Roll-up summaries* on Franchise: Total Spent (SUM), Players Bought (COUNT), Highest Buy (MAX), filtered to Won bids
